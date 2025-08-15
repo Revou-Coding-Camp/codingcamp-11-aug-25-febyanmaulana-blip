@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <button class="closebtn" id="closeSidebar" aria-label="Close menu">×</button>
+    <nav class="sidebar-links" aria-label="Profile Links">
+      <a href="https://github.com/febyanmaulana-blip" target="_blank" rel="noopener">
+        <img src="https://img.favpng.com/13/12/10/github-pages-logo-computer-icons-png-favpng-ew8sjnZfG8RsyhJNBTL2Dw3SR.jpg" alt="GitHub Logo" />
+        GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/febyan-maulana-basyit-5335b3227/" target="_blank" rel="noopener">
+        <img src="https://static.vecteezy.com/system/resources/previews/018/930/480/non_2x/linkedin-logo-linkedin-icon-transparent-free-png.png" alt="LinkedIn Logo" />
+        LinkedIn
+      </a>
+    </nav>
+  </aside>
+
+  <header>
+    <div class="left">
+      <button class="hamburger" id="openSidebar" aria-label="Open menu">☰</button>
+      <img src="download.png" alt="Logo RevoU" />
+    </div>
+
+    <nav class="topnav" aria-label="Main Navigation">
+      <a href="#">Home</a>
+      <a href="#our-profile">Our Profile</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#message-us">Message Us</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="portfolio">
+    <h2>Hi <span id="User">User</span>, Welcome To My Portfolio</h2>
+    <p>Ini adalah website aplikasi pertama yang saya kerjakan di bootcamp minggu ke satu</p>
+    <img src="Project 1.PNG" alt="Hero Image" />
+  </section>
+
+  <section class="hq" id="our-profile">
+    <h3>Our Profile</h3>
+    <div class="profile-content">
+      <p>
+        Perjalanan karier saya dimulai dari dunia administrasi di J&T Express, di mana saya belajar disiplin, detail, dan bagaimana memecahkan masalah setiap hari.
+      </p>
+      <p>
+        Setelah 5 tahun, saya memutuskan untuk menyalurkan kreativitas saya ke dunia bisnis dengan membuka usaha printing pada 2020. Mengelola bisnis sendiri mengajarkan saya tentang inovasi, manajemen, dan keberanian mengambil keputusan.
+      </p>
+      <p>
+        Kini, saya melangkah ke dunia software development, membawa semua pengalaman dan kreativitas saya untuk membangun aplikasi yang fungsional, menarik, dan memberikan solusi nyata bagi orang lain. Saya percaya setiap baris kode bisa menjadi bagian dari cerita besar yang memberi dampak positif.
+      </p>
+    </div>
+  </section>
+
+  <section class="message" id="message-us">
+    <form id="contactForm">
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" required />
+
+      <label for="tanggalLahir">Tanggal Lahir:</label>
+      <input type="date" id="tanggalLahir" required />
+
+      <label>Jenis Kelamin:</label>
+      <div class="radio-row">
+        <label class="inline">
+          <input type="radio" name="gender" value="Laki-Laki" checked />
+          Laki-Laki
+        </label>
+        <label class="inline">
+          <input type="radio" name="gender" value="Perempuan" />
+          Perempuan
+        </label>
+      </div>
+
+      <label for="pesan">Pesan:</label>
+      <textarea id="pesan" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="display-box" id="displayBox">
+      Current time: <span id="currentTime"></span>
+    </div>
+  </section>
+
+  <footer>
+    Created by Febyan Maulana Basyit
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
